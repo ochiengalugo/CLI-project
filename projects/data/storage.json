@@ -1,0 +1,28 @@
+{
+    "users": {
+        "Alex": {
+            "name": "Alex",
+            "email": "alex@moringa.com"
+        },
+        "Izary": {
+            "name": "Izary",
+            "email": "izary@moringa.com"
+        }
+    },
+    "projects": {
+        "CLI-Project": {
+            "title": "CLI-Project",
+            "description": "Python workspace tools suite",
+            "due_date": "2026-06-30",
+            "manager_name": "Alex"
+        }
+    },
+    "tasks": {
+        "CLI-Project -> Data-Testing": {
+            "title": "Data-Testing",
+            "project_title": "CLI-Project",
+            "assigned_to": "Izary",
+            "status": "Pending"
+        }
+    }
+}
